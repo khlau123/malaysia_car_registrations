@@ -58,7 +58,7 @@ SELECT EXTRACT(year FROM date_reg) as year,
 -- Perodua led with 359,904 car registrations followed by Proton at 151,561 car registrations in 2025.
 -- Toyota(14.83%), Honda(8.69%).
 -- Chery(3.64%) and BYD(1.66%) ranked 5th and 6th, ahead of Mitsubishi(1.59%) and Mazda(1.10%)
--- The top 10 makers make up 92.2% of all registrations
+-- The top 10 makers make up 92.2% of 2025 registrations
 
 
 -- top 10 makers that have the most registrations--
@@ -104,7 +104,7 @@ SELECT maker,
 -- Finding:
 -- In 2022, electric market share was 0.42%, and it's increased to 7.85% in 2026.
 -- The fastest growth rate was in 2025-2026 with 2.70%.
--- Data only included 'electic'fuel type excluding hybirds.
+-- Data only included 'electic'fuel type excluding hybrids.
 -- Data in 2026 is only up until November 2026.
 --
 SELECT DISTINCT fuel
@@ -186,7 +186,7 @@ SELECT EXTRACT(month FROM date_reg)AS month,
 -- Covers only the 14% of 2025 registrations with a recorded state
 -- (excludes Rakan Niaga), so it may not represent each whole state.
 -- 12 out of 14 states have the highest petrol share.
--- The top 3 states with highest electric share in 2025 are Pulau Pinang(11.74%), Melaka(11.66%), and  Selangor(10.88%), while Sabah(3.47%), Sarawak(2.76%), Terrengganu(3.44%) have the lowest electric share.
+-- The top 3 states with highest electric share in 2025 are Pulau Pinang(11.74%), Melaka(11.66%), and  Selangor(10.88%), while Sabah(3.47%), Sarawak(2.76%), Terengganu(3.44%) have the lowest electric share.
 -- Sabah(71.49%) and Sarawak(63.72%) stand out in diesel share.
 --  
 
@@ -320,8 +320,7 @@ ORDER BY change DESC;
 -- ---------------------------------------------------------------------
 -- Q9: Data quality: odd states, blank values, odd dates.
 -- ---------------------------------------------------------------------
--- Finding:
---
+
 ---------------------------------------------------------------------------------
 -- check for nulls-- 0 count for all
 SELECT COUNT(*)FILTER (WHERE maker IS NULL OR TRIM(maker)='') as blank_makers,
@@ -352,8 +351,8 @@ SELECT COUNT(*) AS ttl_car_registered,
 -- ---------------------------------------------------------------------
 -- Finding:
 -- Malaysian brands led with 58.9% of registrations (2,410,710), followed by Japanese brands at 31.1% (1,270,509). Together: 90.0%.
--- China (4.0%) and Europe (3.9%) were close behind.
--- Japan's share fell from 36.8% (2022) to 24.9% (Jan-Nov 2026), while China's rose from almost zero to 7.8%.
+-- Europe (4.0%) and China (3.9%) were close behind.
+-- Japan's share fell from 36.8% (2022) to 24.9% (Jan-Nov 2026), while China's rose from almost zero to 7.5%.
 -- Covers 2022 to Nov 2026. Country = where the brand started.
 -- "Other" = makers not in the lookup table (0.7%).
 

@@ -16,5 +16,4 @@ Tools: PostgreSQL, Excel.
 results do not represent the whole market.
 
 ## Note
-Project questions were AI-generated. All queries were written and run
-by me, with AI used as a tutor. Some written summaries were AI-assisted.
+Queries and findings are my own work, with AI used for project questions and feedback.

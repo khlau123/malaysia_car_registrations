@@ -1,4 +1,4 @@
--- Disclaimer: The questions were AI generated, i did the queries myself, while AI gave feedbacks and hints.
+-- Disclaimer: The questions were AI generated, I did the queries myself, while AI gave feedback and hints.
 -- PROJECT: Car registrations in Malaysia, Jan 2022 to Nov 2026
 -- Data: data.gov.my, 4,092,141 registrations. Tool: PostgreSQL.
 --
@@ -320,7 +320,8 @@ ORDER BY change DESC;
 -- ---------------------------------------------------------------------
 -- Q9: Data quality: odd states, blank values, odd dates.
 -- ---------------------------------------------------------------------
-
+-- Finding: No blank values. Dates run from 2022-01-01 to 2026-11-30.
+-- "Rakan Niaga" is not a state and covers 85.8% of rows.
 ---------------------------------------------------------------------------------
 -- check for nulls-- 0 count for all
 SELECT COUNT(*)FILTER (WHERE maker IS NULL OR TRIM(maker)='') as blank_makers,
